@@ -170,6 +170,10 @@ h6
     font-style: italic;
 }
 
+article > dl {
+    margin-left: 2em;
+}
+
 .ancestors { color: #999; }
 .ancestors a
 {
